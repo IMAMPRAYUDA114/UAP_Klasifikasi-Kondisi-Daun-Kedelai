@@ -1,1 +1,1 @@
-# UAP_Klasifikasi-Kondisi-Daun-Kedelai-
+# UAP_Klasifikasi-Kondisi-Daun-Kedelai
