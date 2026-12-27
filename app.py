@@ -1,4 +1,3 @@
-
 import base64
 import hashlib
 import json
@@ -576,6 +575,11 @@ def footer():
 # 5. HALAMAN BERANDA
 # ============================================================
 
+def buka_klasifikasi():
+    """Callback tombol beranda untuk membuka halaman klasifikasi."""
+    st.session_state["menu_navigasi"] = "Klasifikasi"
+
+
 def halaman_beranda():
     hero()
 
@@ -668,12 +672,11 @@ def halaman_beranda():
 
     st.markdown("<br><br>", unsafe_allow_html=True)
 
-    if st.button(
+    st.button(
         "Mulai Klasifikasi Daun  →",
-        type="primary"
-    ):
-        st.session_state["halaman"] = "Klasifikasi"
-        st.rerun()
+        type="primary",
+        on_click=buka_klasifikasi
+    )
 
 
 # ============================================================
@@ -1202,8 +1205,8 @@ def halaman_riwayat():
 # 12. NAVIGASI UTAMA WEBSITE
 # ============================================================
 
-if "halaman" not in st.session_state:
-    st.session_state["halaman"] = "Beranda"
+if "menu_navigasi" not in st.session_state:
+    st.session_state["menu_navigasi"] = "Beranda"
 
 if "riwayat" not in st.session_state:
     st.session_state["riwayat"] = []
@@ -1237,7 +1240,7 @@ with col_nav:
         menu,
         horizontal=True,
         label_visibility="collapsed",
-        key="halaman"
+        key="menu_navigasi"
     )
 
 st.markdown(
