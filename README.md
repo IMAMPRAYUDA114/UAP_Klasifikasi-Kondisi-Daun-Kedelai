@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Klasifikasi Kondisi Daun Kedelai Menggunakan CNN dan MobileNetV2 Berbasis Pengolahan Citra
 Imam Prayuda - 202310370311114
 
@@ -87,8 +86,5 @@ Metrik Precision, Recall, dan F1-score adalah rata-rata makro (tiap kelas berbob
     contoh/             gambar contoh
     requirements.txt    dependensi
 
-## 5. Live Demo
-ISI_LINK_STREAMLIT_DI_SINI
-=======
-# UAP_Klasifikasi-Kondisi-Daun-Kedelai
->>>>>>> 777c230175d13156a68858e31923cff20fa94c72
+## 5. LINK STREAMLIT
+https://daunkedelai.streamlit.app/
